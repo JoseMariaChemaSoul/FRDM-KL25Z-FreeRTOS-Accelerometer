@@ -1,0 +1,11 @@
+C:\ChemaDev\Embedded\FRDM-KL25z\AcelerometerI2C_and_Queue\drivers/fsl_gpio.h:157:20:GPIO_WritePinOutput	24	static
+C:\ChemaDev\Embedded\FRDM-KL25z\AcelerometerI2C_and_Queue\drivers/fsl_gpio.h:175:20:GPIO_SetPinsOutput	16	static
+C:\ChemaDev\Embedded\FRDM-KL25z\AcelerometerI2C_and_Queue\drivers/fsl_gpio.h:186:20:GPIO_ClearPinsOutput	16	static
+../source/freertos_queue.c:41:5:main	16	static
+../source/freertos_queue.c:83:13:TareaSensor_Productor	56	static
+../source/freertos_queue.c:112:13:TareaSensor_Consumidor	32	static
+../source/freertos_queue.c:148:13:I2C0_WriteReg	32	static
+../source/freertos_queue.c:176:13:MMA8451_Init	32	static
+../source/freertos_queue.c:193:16:I2C0_ReadReg	24	static
+../source/freertos_queue.c:235:13:I2C0_WaitFlag	16	static
+../source/freertos_queue.c:253:13:I2C0_Init	8	static
